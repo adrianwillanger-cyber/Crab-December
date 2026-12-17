@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>King and Snow Crab Market Dashboard, December 2026</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="King and snow crab supply, U.S. imports, prices and market conditions, December 2026. By Les Hodges, L. Hodges Seafood &amp; Consulting.">
+<meta property="og:title" content="King and Snow Crab Market Dashboard, December 2026">
+<meta property="og:description" content="King and snow crab supply, U.S. imports, prices and market conditions, December 2026. By Les Hodges, L. Hodges Seafood &amp; Consulting.">
+<meta property="og:type" content="website">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Source+Serif+4:opsz,wght@8..60,400&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0b1418);--ink:light-dark(#142026,#e8eef1);--muted:light-dark(#51626b,#a3b4bd);--panel:light-dark(#f5f8f9,#132027);--line:light-dark(#d5dfe3,#2b3c45);--bar:light-dark(#1a6f94,#5fb4d8);--prev:light-dark(#a9b8bf,#5c6f79);--sans:Inter,system-ui,sans-serif;--serif:"Source Serif 4",Cambria,serif}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+body{margin:0;background:var(--bg);font-family:var(--sans)}
+.cr{max-width:1240px;margin:0 auto;padding:20px 16px 40px}
+@media print{.cr-seg{display:none!important}.cr-card{break-inside:avoid}*{print-color-adjust:exact;-webkit-print-color-adjust:exact}}
+.cr{color:var(--ink);font-family:var(--sans);display:grid;gap:24px;line-height:1.5}
+.cr *{box-sizing:border-box;min-width:0}
+.cr h1,.cr h2,.cr h3,.cr p{margin:0}
+.cr-hero{background:#0c3a4f;color:#f3f8fa;border-radius:14px;padding:clamp(20px,4vw,40px)}
+.cr-top{display:flex;flex-wrap:wrap;gap:4px 24px;justify-content:space-between;font-size:15px;margin-bottom:26px}
+.cr-top b{font-weight:600}.cr-top span{color:#b9d0da}
+.cr-split{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,330px),1fr));gap:30px 48px;align-items:center}
+.cr-hero h1{font-family:var(--serif);font-weight:400;font-size:clamp(32px,4.6vw,48px);line-height:1.08;margin-bottom:16px;text-wrap:balance}
+.cr-lead{font-size:17px;max-width:48ch}
+.cr-hero h2{font-size:16px;font-weight:600;margin-bottom:12px}
+.cr-cal{min-height:330px;display:grid;gap:11px;align-content:start}
+.cr-mo{display:grid;grid-template-columns:31fr 31fr 28fr 31fr 30fr;font-size:13px;color:#b9d0da}
+.cr-ev{font-size:14px}
+.cr-ev div:first-child{display:flex;flex-wrap:wrap;justify-content:space-between;gap:0 12px}
+.cr-ev small{font-size:13px;color:#b9d0da}
+.cr-ln{position:relative;height:12px;background:#174b63;border-radius:6px;margin-top:4px}
+.cr-ln i{position:absolute;top:0;bottom:0;border-radius:6px}
+.cr-key{display:flex;flex-wrap:wrap;gap:4px 18px;font-size:13px;color:#b9d0da;margin-top:14px!important}
+.cr-key i{display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:6px;vertical-align:-1px}
+.cr-kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:20px 28px;padding:4px 2px}
+.cr-kpis h2{font-size:14px;font-weight:500;color:var(--muted)}
+.cr-kpis .n{font-family:var(--serif);font-size:35px;line-height:1.2;font-variant-numeric:tabular-nums}
+.cr-kpis .c,.cr-note{font-size:13px;color:var(--muted)}
+.cr-card{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:clamp(16px,3vw,24px)}
+.cr-card h2{font-size:19px;font-weight:600;line-height:1.3;margin-bottom:4px}
+.cr-card h3{font-size:16px;font-weight:600;margin-bottom:6px}
+.cr-card .cr-note{margin-bottom:16px;max-width:78ch}
+.cr-two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,360px),1fr));gap:24px}
+.cr-card p.t{font-size:15px;max-width:62ch}
+.cr-h{font-size:24px;font-family:var(--serif);font-weight:400;margin-top:8px!important}
+.cr-bars{display:grid;gap:15px;align-content:start}
+.cr-b{font-size:14px;display:grid;grid-template-columns:1fr auto;gap:3px 12px}
+.cr-b strong{font-variant-numeric:tabular-nums}
+.cr-b small{grid-column:1/-1;font-size:13px;color:var(--muted)}
+.cr-b .bar{grid-column:1/-1;height:12px;background:var(--line);border-radius:3px;overflow:hidden}
+.cr-b .bar.s{background:none;height:10px}
+.cr-b .bar i{display:block;height:100%;border-radius:3px;min-width:2px}
+.cr-seg{display:flex;flex-wrap:wrap;gap:8px 20px;margin-bottom:18px}
+.cr-seg div{display:flex;gap:6px;flex-wrap:wrap}
+.cr-seg button{min-height:40px;padding:0 14px;border-radius:999px;border:1px solid var(--line);background:transparent;color:var(--ink);font:inherit;font-size:14px;cursor:pointer}
+.cr-seg button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.cr-seg button:focus-visible{outline:3px solid var(--bar);outline-offset:2px}
+.cr-imp{min-height:330px}
+.cr-mk{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:24px 32px;min-height:200px;margin-top:14px}
+.cr-mk b{display:block;font-size:20px;font-family:var(--serif);font-weight:400;margin-bottom:6px}
+.cr-mk p{font-size:14px}.cr-mk p+p{margin-top:8px;color:var(--muted)}
+.cr-scroll{overflow-x:auto}
+.cr table{border-collapse:collapse;width:100%;font-size:14px;font-variant-numeric:tabular-nums}
+.cr th,.cr td{padding:9px 14px 9px 0;text-align:left;border-bottom:1px solid var(--line);vertical-align:top}
+.cr th{font-size:13px;font-weight:600;color:var(--muted)}
+.cr .ty td{font-weight:600}.cr .su td{color:var(--muted)}.cr .su td:first-child{padding-left:16px}
+.cr-foot{font-size:13px;color:var(--muted);max-width:95ch}
+.cr-foot a{color:inherit}
+.cr td:nth-child(2){white-space:nowrap}.cr #king-types td:nth-child(n+2){white-space:nowrap}
+</style>
+</head>
+<body>
+<main class="cr">
+<header class="cr-hero" id="overview">
+  <div class="cr-top"><b>L. Hodges Seafood &amp; Consulting</b><span>King and snow crab, December 2026</span></div>
+  <div class="cr-split">
+    <div>
+      <h1>Holiday sales will decide how much room buyers have in early 2027</h1>
+      <p class="cr-lead">Orders booked ahead of the holidays are moving well. Spot sales are slower and often need a real price cut. Whatever crab is left in January will compete with new production from Alaska and Norway.</p>
+    </div>
+    <div id="calendar">
+      <h2>What reaches the market, and when</h2>
+      <div class="cr-cal" data-draw="calendar"></div>
+      <p class="cr-key"><span><i style="background:#8fd0e8"></i>New supply</span><span><i style="background:#ff9478"></i>Demand</span></p>
+    </div>
+  </div>
+</header>
+
+<section class="cr-kpis" id="key-figures" aria-label="Key figures">
+  <div id="kpi-snow"><h2>U.S. frozen snow crab imports</h2><div class="n" data-draw="v" data-d="imports" data-i="Snow-Total" data-f="ytd_2026" data-as="lb">—</div><p class="c">January to October, <span data-draw="v" data-d="imports" data-i="Snow-Total" data-f="ytd_change" data-as="chg">—</span> from 2025</p></div>
+  <div id="kpi-king"><h2>U.S. frozen king crab imports</h2><div class="n" data-draw="v" data-d="imports" data-i="King-Total" data-f="ytd_2026" data-as="lb">—</div><p class="c">January to October, <span data-draw="v" data-d="imports" data-i="King-Total" data-f="ytd_change" data-as="chg">—</span> from 2025</p></div>
+  <div id="kpi-norway"><h2>Norway’s crab exports</h2><div class="n" data-draw="v" data-d="facts" data-i="norway_value" data-f="value" data-as="usd">—</div><p class="c">Through November, <span data-draw="v" data-d="facts" data-i="norway_us_share" data-f="value" data-as="pct">—</span> of it to the U.S.</p></div>
+  <div id="kpi-japan"><h2>U.S. crab shipments from Japan</h2><div class="n" data-draw="v" data-d="facts" data-i="japan_lb" data-f="value" data-as="lb">—</div><p class="c">January to November, <span data-draw="v" data-d="facts" data-i="japan_change" data-f="value" data-as="chg">—</span> from 2025</p></div>
+</section>
+
+<section class="cr-two" id="scenarios" aria-label="Two paths for early 2027">
+  <div class="cr-card"><h3>If December clears inventory</h3><p class="t">Buyers have room to take on Alaska bairdi and Norway’s early offers. Japanese importers can return for Barents Sea red king crab.</p></div>
+  <div class="cr-card"><h3>If December is slow</h3><p class="t">New offers compete with crab already in cold storage. Discounts may carry into January, and Japanese buyers stay selective on price, size and volume.</p></div>
+</section>
+
+<h2 class="cr-h">Supply picture</h2>
+<div class="cr-two">
+<section class="cr-card" id="volumes">
+  <h2>The next season brings more bairdi and more Norwegian crab</h2>
+  <p class="cr-note">Change is from the prior season or year. Alaska volumes are in pounds and the rest are in metric tons (t).</p>
+  <div class="cr-scroll"><table><thead><tr><th>Fishery</th><th>Volume</th><th>Change</th></tr></thead><tbody data-draw="quotas"></tbody></table></div>
+</section>
+<section class="cr-card" id="landed">
+  <h2>How much of each quota is landed</h2>
+  <p class="cr-note">The low bars show where crab is still to come. Canada’s two fisheries are finished for 2026.</p>
+  <div class="cr-bars" style="min-height:380px" data-draw="progress"></div>
+</section>
+</div>
+
+<h2 class="cr-h">U.S. and global markets</h2>
+<section class="cr-card" id="king-types">
+  <h2>U.S. king crab imports by type</h2>
+  <p class="cr-note">Frozen, in pounds, January to October. Red king totals are added from the supplier rows and replace the totals printed in the newsletter.</p>
+  <div class="cr-scroll"><table><thead><tr><th>Type and supplier</th><th>2026</th><th>2025</th><th>Change</th><th>October 2026</th></tr></thead><tbody data-draw="king"></tbody></table></div>
+</section>
+
+<section class="cr-card" id="us-imports">
+  <h2>U.S. frozen crab imports by supplier</h2>
+  <p class="cr-note">Pounds. The solid bar is 2026 and the gray bar is the same period in 2025.</p>
+  <div class="cr-seg">
+    <div role="group" aria-label="Species"><button type="button" data-p="species" data-x="King">King crab</button><button type="button" data-p="species" data-x="Snow">Snow crab</button></div>
+    <div role="group" aria-label="Period"><button type="button" data-p="period" data-x="ytd">January to October</button><button type="button" data-p="period" data-x="oct">October only</button></div>
+  </div>
+  <div class="cr-bars cr-imp" data-draw="imports"></div>
+</section>
+
+<section class="cr-card" id="markets">
+  <h2>Four markets at four different speeds</h2>
+  <div class="cr-mk" data-draw="markets"></div>
+</section>
+
+<div class="cr-two">
+<section class="cr-card" id="prices">
+  <h2>Price board</h2>
+  <p class="cr-note">Markets, currencies and product forms differ, so compare each price only with its own history.</p>
+  <div class="cr-scroll"><table><thead><tr><th>Product</th><th>Price</th><th>Move</th></tr></thead><tbody data-draw="prices"></tbody></table></div>
+</section>
+<section class="cr-card" id="russia-flows">
+  <h2>China takes Russia’s live crab</h2>
+  <p class="cr-note">Imports of Russian crab in metric tons, January to October 2026 unless noted.</p>
+  <div class="cr-bars" style="min-height:230px" data-draw="russia"></div>
+  <h3 style="margin-top:22px">Japan is buying less snow crab</h3>
+  <p class="t">Frozen snow crab imports from all origins were <span data-draw="v" data-d="facts" data-i="jp_snow_t" data-f="value" data-as="t">—</span> through October, <span data-draw="v" data-d="facts" data-i="jp_snow_change" data-f="value" data-as="chg">—</span> from a year earlier. Frozen king crab was <span data-draw="v" data-d="facts" data-i="jp_king_t" data-f="value" data-as="t">—</span>, <span data-draw="v" data-d="facts" data-i="jp_king_change" data-f="value" data-as="chg">—</span>.</p>
+</section>
+</div>
+
+<section class="cr-card" id="buyers">
+  <h2>For U.S. buyers</h2>
+  <p class="t">Crab shipped from a third country can still be Russian-harvested, and U.S. restrictions apply to it wherever it was processed. Before you commit, confirm the harvest origin, the documents required by NOAA’s Seafood Import Monitoring Program and the quality inspection.</p>
+</section>
+
+<p class="cr-foot">By Les Hodges, President of L. Hodges Seafood &amp; Consulting, LLC. Figures are from <em>King and Snow Crab: An International Perspective</em>, December 2026. The newsletter’s sources include NOAA Fisheries and Expana Urner Barry, the Alaska Department of Fish and Game, the Norwegian Seafood Council, Japan Customs, Undercurrent News and trade contacts. <a href="https://eepurl.com/gaUb9r">Subscribe to the newsletter</a></p>
+</main>
+<script>
+// Every figure on the page. To update it, edit these rows.
+const DATA = {
+  imports: [
+    {"id": "Snow-Canada", "species": "Snow", "country": "Canada", "oct_2026": 963770, "sep_2026": 1834878, "oct_2025": 620372, "ytd_2026": 119067207, "ytd_2025": 119425883, "oct_change": 0.55353562, "ytd_change": -0.00300334, "month_change": -0.47474982},
+    {"id": "Snow-Norway", "species": "Snow", "country": "Norway", "oct_2026": 37000, "sep_2026": 371288, "oct_2025": 27161, "ytd_2026": 12825640, "ytd_2025": 11618608, "oct_change": 0.36224734, "ytd_change": 0.10388783, "month_change": -0.9003469},
+    {"id": "Snow-Greenland", "species": "Snow", "country": "Greenland", "oct_2026": 24980, "sep_2026": 102399, "oct_2025": 101074, "ytd_2026": 1240511, "ytd_2025": 1069736, "oct_change": -0.75285434, "ytd_change": 0.15964219, "month_change": -0.75605231},
+    {"id": "Snow-Other", "species": "Snow", "country": "Other, incl. Japan", "oct_2026": 190070, "sep_2026": 32390, "oct_2025": 12044, "ytd_2026": 1088373, "ytd_2025": 654872, "oct_change": 14.78130189, "ytd_change": 0.66196295, "month_change": 4.86816919},
+    {"id": "Snow-Total", "species": "Snow", "country": "Total", "oct_2026": 1215820, "sep_2026": 2340955, "oct_2025": 760651, "ytd_2026": 134221731, "ytd_2025": 132769099, "oct_change": 0.59839401, "ytd_change": 0.01094104, "month_change": -0.48063077},
+    {"id": "King-Argentina", "species": "King", "country": "Argentina", "oct_2026": 221679, "sep_2026": 131033, "oct_2025": 280090, "ytd_2026": 2318401, "ytd_2025": 2490171, "oct_change": -0.20854368, "ytd_change": -0.0689792, "month_change": 0.69177993},
+    {"id": "King-Norway", "species": "King", "country": "Norway", "oct_2026": 123515, "sep_2026": 110708, "oct_2025": 182276, "ytd_2026": 891690, "ytd_2025": 1157325, "oct_change": -0.32237376, "ytd_change": -0.22952498, "month_change": 0.1156827},
+    {"id": "King-Other", "species": "King", "country": "Other, incl. Japan", "oct_2026": 286732, "sep_2026": 269887, "oct_2025": 133742, "ytd_2026": 1693197, "ytd_2025": 953575, "oct_change": 1.14391889, "ytd_change": 0.77563065, "month_change": 0.06241501},
+    {"id": "King-Total", "species": "King", "country": "Total", "oct_2026": 631926, "sep_2026": 511628, "oct_2025": 596108, "ytd_2026": 4903288, "ytd_2025": 4601071, "oct_change": 0.06008643, "ytd_change": 0.06568405, "month_change": 0.23512787}
+  ],
+  calendar: [
+    {"id": "holiday", "event": "Holiday selling season", "start": "2026-12-01", "end": "2026-12-31", "note": "Sell-through decides carryover", "kind": "demand"},
+    {"id": "golden", "event": "Aleutian golden king crab", "start": "2026-12-01", "end": "2027-04-30", "note": "Season runs through April 30", "kind": "supply"},
+    {"id": "alaska", "event": "Alaska bairdi and opilio", "start": "2027-01-01", "end": "2027-03-31", "note": "Main volume expected in the first quarter", "kind": "supply"},
+    {"id": "norway", "event": "Norway’s new offers", "start": "2027-02-01", "end": "2027-04-30", "note": "As early as February", "kind": "supply"},
+    {"id": "lunar", "event": "Lunar New Year", "start": "2027-02-06", "end": "2027-02-06", "note": "February 6", "kind": "demand"},
+    {"id": "canada", "event": "Canada snow crab opening", "start": "2027-04-01", "end": "2027-04-30", "note": "Expected in April", "kind": "supply"}
+  ],
+  quotas: [
+    {"id": "q0", "fishery": "Alaska bairdi (Bering Sea)", "basis": "2026/27 quota", "volume": "32.1M lb", "change": "Nearly 3 times last season"},
+    {"id": "q1", "fishery": "Norway red king", "basis": "2027 advice, not yet a quota", "volume": "1,690 t", "change": "Nearly double"},
+    {"id": "q2", "fishery": "Norway snow", "basis": "2027 quota", "volume": "16,594 t", "change": "Up 35%"},
+    {"id": "q3", "fishery": "Russia, all crab", "basis": "Harvest to Nov 9", "volume": "About 85,000 t", "change": "Up 7%"},
+    {"id": "q4", "fishery": "Japan red snow", "basis": "2026/27 allocation", "volume": "14,610 t", "change": "Up 2.5%"},
+    {"id": "q5", "fishery": "Japan opilio", "basis": "2026/27 allocation", "volume": "4,933 t", "change": "Down 13%"},
+    {"id": "q6", "fishery": "Alaska opilio (Bering Sea)", "basis": "2026/27 quota", "volume": "5.1M lb", "change": "Down 45%"}
+  ],
+  progress: [
+    {"id": "p0", "fishery": "Southeastern Nova Scotia snow", "landed_share": 0.999, "detail": "About 8,218 t landed, 2026 season"},
+    {"id": "p1", "fishery": "Newfoundland and Labrador snow", "landed_share": 0.976, "detail": "About 59,550 of 61,004 t, 2026 season"},
+    {"id": "p2", "fishery": "Bristol Bay red king", "landed_share": 0.945, "detail": "3.22M of 3.41M lb, December 1"},
+    {"id": "p3", "fishery": "Aleutian golden king", "landed_share": 0.56, "detail": "2.65M of 4.742M lb, November 25"},
+    {"id": "p4", "fishery": "Eastern bairdi", "landed_share": 0.34, "detail": "1.50M lb landed, individual quotas, December 1"},
+    {"id": "p5", "fishery": "Western bairdi", "landed_share": 0.2, "detail": "4.96M lb landed, individual quotas, December 1"},
+    {"id": "p6", "fishery": "Bering Sea opilio", "landed_share": 0.03, "detail": "134,376 lb landed, individual quotas, December 1"}
+  ],
+  markets: [
+    {"id": "us", "market": "United States", "direction": "Uneven", "now": "Programs booked ahead are moving. Spot sales are slow and often need a price cut. Red king prices have eased, and snow crab has fallen more on volume deals.", "watch": "Inventory left after the holidays"},
+    {"id": "cn", "market": "China", "direction": "Recovering", "now": "Live snow crab rose 4% to 12% in a week in Shanghai. Larger red king firmed, while smaller sizes were generally steady or lower.", "watch": "Whether gains hold into Lunar New Year"},
+    {"id": "kr", "market": "South Korea", "direction": "Uneven recovery", "now": "Live prices are improving after oversupply, but Seoul auctions swing from day to day. Consumer confidence fell for a second month.", "watch": "Chinese orders for crab held in Korea"},
+    {"id": "jp", "market": "Japan", "direction": "Weak", "now": "Carryover red king still weighs on the market. Retail sales are below expectations, and a yen near ¥160 to the dollar keeps replacement costs high.", "watch": "New Year sell-through"}
+  ],
+  prices: [
+    {"id": "pr0", "product": "Live snow, 1.15–1.25 kg", "place": "Shanghai wholesale", "price": "CNY 224/kg", "when": "Nov 30", "move": "Up 12% in a week"},
+    {"id": "pr1", "product": "Live red king, Barents Sea, 2.8–3 kg", "place": "Shanghai wholesale", "price": "CNY 304/kg", "when": "Nov 30", "move": "Up 4.8% in a week"},
+    {"id": "pr2", "product": "Live red king, Far East, 2.8–3 kg", "place": "Shanghai wholesale", "price": "CNY 320/kg", "when": "Nov 30", "move": "Up 3.2% in a week"},
+    {"id": "pr3", "product": "Live Russian snow", "place": "Seoul auction", "price": "$29.60/kg", "when": "Nov 20", "move": "Up from $24.60 a day earlier"},
+    {"id": "pr4", "product": "Live Russian king", "place": "Seoul auction", "price": "$45.00/kg", "when": "Nov 20", "move": "Down 7.7% in a day"},
+    {"id": "pr5", "product": "Frozen king", "place": "Norway export average", "price": "$79.40/kg", "when": "November", "move": "Not stated"},
+    {"id": "pr6", "product": "Live king", "place": "Norway export average", "price": "$46.70/kg", "when": "November", "move": "Not stated"}
+  ],
+  russia: [
+    {"id": "cn-live", "flow": "China, live", "tonnes": 37000, "change": "Up 18%"},
+    {"id": "kr-frozen", "flow": "South Korea, frozen", "tonnes": 10200, "change": "Up 32%"},
+    {"id": "kr-live", "flow": "South Korea, live", "tonnes": 8400, "change": "Change and period not stated"},
+    {"id": "cn-frozen", "flow": "China, frozen", "tonnes": 6000, "change": "Up 48%"}
+  ],
+  facts: [
+    {"id": "norway_value", "value": 210000000.0},
+    {"id": "norway_us_share", "value": 0.56},
+    {"id": "norway_snow_t", "value": 7779},
+    {"id": "norway_king_t", "value": 1137},
+    {"id": "norway_snow_change", "value": 0.06},
+    {"id": "norway_king_change", "value": -0.35},
+    {"id": "japan_lb", "value": 1142676},
+    {"id": "japan_change", "value": -0.4147737},
+    {"id": "jp_king_t", "value": 2457},
+    {"id": "jp_king_change", "value": 0.032},
+    {"id": "jp_snow_t", "value": 10997},
+    {"id": "jp_snow_change", "value": -0.152}
+  ],
+  king: [
+    {"id": "k0", "type": "Red king", "label": "Red king", "level": "type", "oct_2026": 211393, "sep_2026": 196844, "oct_2025": 154533, "ytd_2026": 1520651, "ytd_2025": 1819559, "ytd_change": -0.16427497, "oct_change": 0.3679473},
+    {"id": "k1", "type": "Red king", "label": "Norway", "level": "supplier", "oct_2026": 123515, "sep_2026": 110708, "oct_2025": 153109, "ytd_2026": 891690, "ytd_2025": 1157171, "ytd_change": -0.22942244, "oct_change": -0.19328714},
+    {"id": "k2", "type": "Red king", "label": "Other, incl. Japan", "level": "supplier", "oct_2026": 87878, "sep_2026": 86136, "oct_2025": 1424, "ytd_2026": 628961, "ytd_2025": 662388, "ytd_change": -0.05046438, "oct_change": 60.71207865},
+    {"id": "k3", "type": "Southern red king", "label": "Southern red king", "level": "type", "oct_2026": 270167, "sep_2026": 133178, "oct_2025": 312515, "ytd_2026": 2775194, "ytd_2025": 2310784, "ytd_change": 0.20097508, "oct_change": -0.1355071},
+    {"id": "k4", "type": "Southern red king", "label": "Argentina", "level": "supplier", "oct_2026": 221679, "sep_2026": 131033, "oct_2025": 280090, "ytd_2026": 2318401, "ytd_2025": 2207964, "ytd_change": 0.05001757, "oct_change": -0.20854368},
+    {"id": "k5", "type": "Southern red king", "label": "Other, incl. Chile", "level": "supplier", "oct_2026": 48488, "sep_2026": 2145, "oct_2025": 32425, "ytd_2026": 456793, "ytd_2025": 102820, "ytd_change": 3.44264734, "oct_change": 0.49538936},
+    {"id": "k6", "type": "Blue king", "label": "Blue king", "level": "type", "oct_2026": 148720, "sep_2026": 181606, "oct_2025": 98676, "ytd_2026": 589556, "ytd_2025": 188019, "ytd_change": 2.13561927, "oct_change": 0.50715473},
+    {"id": "k7", "type": "Blue king", "label": "Other, incl. Japan", "level": "supplier", "oct_2026": 148720, "sep_2026": 181606, "oct_2025": 98676, "ytd_2026": 589556, "ytd_2025": 188019, "ytd_change": 2.13561927, "oct_change": 0.50715473},
+    {"id": "k8", "type": "Golden king", "label": "Golden king", "level": "type", "oct_2026": 0, "sep_2026": 0, "oct_2025": 0, "ytd_2026": 0, "ytd_2025": 192041, "ytd_change": -1.0, "oct_change": null},
+    {"id": "k9", "type": "Golden king", "label": "Other, incl. Japan", "level": "supplier", "oct_2026": 0, "sep_2026": 0, "oct_2025": 0, "ytd_2026": 0, "ytd_2025": 192041, "ytd_change": -1.0, "oct_change": null}
+  ]
+};
+const view = { species: 'King', period: 'ytd' };
+const commas = (v) => v.toLocaleString('en-US');
+const maxOf = (rows, fn) => Math.max(...rows.map(fn));
+const drawings = {};
+const draw = (name, fn) => { drawings[name] = () => document.querySelectorAll(`[data-draw="${name}"]`).forEach(fn); drawings[name](); };
+const make = (tag, text, cls) => { const e = document.createElement(tag); if (text != null) e.textContent = text; if (cls) e.className = cls; return e; };
+const get = (el, id) => DATA[id];
+const lb = (v) => v >= 1e6 ? (v / 1e6).toFixed(v >= 1e7 ? 1 : 2) + 'M lb' : commas(v) + ' lb';
+const chg = (v) => v == null ? '—' : v > 5 ? 'about ' + Math.round(v + 1) + ' times' : (v < 0 ? 'down ' : 'up ') + (Math.abs(v) * 100).toFixed(1) + '%';
+const F = { lb, chg, usd: (v) => '$' + Math.round(v / 1e6) + 'M', pct: (v) => Math.round(v * 100) + '%', t: (v) => commas(v) + ' t' };
+
+draw('v', (el) => { const { d, i, f, as } = el.dataset; el.textContent = F[as](DATA[d].find((x) => x.id === i)[f]); });
+
+draw('calendar', (el) => {
+  const r = get(el, 'calendar'); if (!r) return;
+  const day = (s) => Date.parse(s + 'T00:00:00Z') / 864e5, a = day('2026-12-01'), n = day('2027-05-01') - a;
+  const mo = make('div', null, 'cr-mo'); mo.append(...['Dec', 'Jan', 'Feb', 'Mar', 'Apr'].map((m) => make('span', m)));
+  el.replaceChildren(mo, ...r.map((x) => {
+    const row = make('div', null, 'cr-ev'), head = make('div'), ln = make('div', null, 'cr-ln'), i = make('i');
+    head.append(make('span', x.event), make('small', x.note));
+    i.style.left = (day(x.start) - a) / n * 100 + '%';
+    i.style.width = Math.max(2.4, (day(x.end) + 1 - day(x.start)) / n * 100) + '%';
+    i.style.background = x.kind === 'supply' ? '#8fd0e8' : '#ff9478';
+    ln.append(i); row.append(head, ln); return row;
+  }));
+});
+
+const table = (name, cells) => draw(name, (el) => {
+  const r = get(el, name); if (!r) return;
+  el.replaceChildren(...r.map((x) => { const tr = make('tr'); tr.append(...cells(x)); return tr; }));
+});
+const two = (a, b) => { const td = make('td', a); const s = make('div', b, 'cr-note'); s.style.margin = '0'; td.append(s); return td; };
+table('quotas', (x) => [two(x.fishery, x.basis), make('td', x.volume), make('td', x.change)]);
+table('prices', (x) => [two(x.product, x.place + ', ' + x.when), make('td', x.price), make('td', x.move)]);
+
+draw('king', (el) => {
+  const r = get(el, 'king'); if (!r) return;
+  const n = (v) => v ? commas(v) : '0';
+  el.replaceChildren(...r.map((x) => {
+    const tr = make('tr', null, x.level === 'type' ? 'ty' : 'su');
+    tr.append(make('td', x.label), make('td', n(x.ytd_2026)), make('td', n(x.ytd_2025)), make('td', chg(x.ytd_change)), make('td', n(x.oct_2026)));
+    return tr;
+  }));
+});
+const bar = (w, color, cls) => { const b = make('div', null, 'bar ' + (cls || '')), i = make('i'); i.style.width = w * 100 + '%'; i.style.background = color; b.append(i); return b; };
+draw('progress', (el) => {
+  const r = get(el, 'progress'); if (!r) return;
+  el.replaceChildren(...r.map((x) => { const d = make('div', null, 'cr-b'); d.append(make('span', x.fishery), make('strong', +(x.landed_share * 100).toFixed(1) + '%'), bar(x.landed_share, 'var(--bar)'), make('small', x.detail)); return d; }));
+});
+draw('russia', (el) => {
+  const r = get(el, 'russia'); if (!r) return;
+  const m = maxOf(r, (x) => x.tonnes);
+  el.replaceChildren(...r.map((x) => { const d = make('div', null, 'cr-b'); d.append(make('span', x.flow), make('strong', 'About ' + F.t(x.tonnes)), bar(x.tonnes / m, 'var(--bar)'), make('small', x.change)); return d; }));
+});
+draw('imports', (el) => {
+  const all = get(el, 'imports'); if (!all) return;
+  const p = view, now = p.period === 'oct' ? 'oct_2026' : 'ytd_2026', then = p.period === 'oct' ? 'oct_2025' : 'ytd_2025', c = p.period === 'oct' ? 'oct_change' : 'ytd_change';
+  const r = all.filter((x) => x.species === (p.species || 'King')), m = maxOf(r, (x) => Math.max(x[now], x[then]));
+  el.replaceChildren(...r.map((x) => {
+    const d = make('div', null, 'cr-b');
+    d.append(make(x.country === 'Total' ? 'strong' : 'span', x.country), make('strong', lb(x[now])), bar(x[now] / m, 'var(--bar)', 's'), bar(x[then] / m, 'var(--prev)', 's'),
+      make('small', `${lb(x[then])} in 2025, ${x[c] > 5 ? 'now ' : ''}${chg(x[c])}${x[c] > 5 ? ' that' : ''}`));
+    return d;
+  }));
+});
+draw('markets', (el) => {
+  const r = get(el, 'markets'); if (!r) return;
+  el.replaceChildren(...r.map((x) => { const d = make('div'); d.append(make('h3', x.market), make('b', x.direction), make('p', x.now), make('p', 'Watch: ' + x.watch)); return d; }));
+});
+const buttons = document.querySelectorAll('.cr-seg button');
+const press = () => buttons.forEach((b) => b.setAttribute('aria-pressed', String(view[b.dataset.p] === b.dataset.x)));
+buttons.forEach((b) => b.addEventListener('click', () => { view[b.dataset.p] = b.dataset.x; press(); drawings.imports(); }));
+press();
+</script>
+</body>
+</html>
